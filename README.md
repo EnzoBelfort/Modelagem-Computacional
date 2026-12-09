@@ -3,6 +3,7 @@
 O pipeline detecta e segmenta plumas de chaminés em vídeo, mede a forma e o movimento de cada pluma ao longo do tempo e compara o lado para onde ela vai com o vento do ERA5.
 
 Tudo está em um notebook, com explicações em cada etapa.
+[Colab](https://cds.climate.copernicus.eu/)
 
 ## Como rodar
 
