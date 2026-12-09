@@ -1,6 +1,6 @@
 # Plumas de chaminés: detecção, segmentação e comparação com o vento
 
-Projeto de Modelagem Computacional. O pipeline detecta e segmenta plumas de chaminés em vídeo, mede a forma e o movimento de cada pluma ao longo do tempo e compara o lado para onde ela vai com o vento do ERA5.
+O pipeline detecta e segmenta plumas de chaminés em vídeo, mede a forma e o movimento de cada pluma ao longo do tempo e compara o lado para onde ela vai com o vento do ERA5.
 
 Tudo está em um notebook, com explicações em cada etapa.
 
@@ -48,3 +48,6 @@ A seção *Testes das funções puras* roda 35 testes de propriedades (Hypothesi
 - [ERA5](https://cds.climate.copernicus.eu/) (Copernicus/ECMWF): licença Copernicus.
 
 Os dados não estão no repositório. O notebook baixa os conjuntos públicos para o Drive.
+
+## Link do vídeo de explicação do modelo
+- [Vídeo do Projeto](https://youtu.be/FMCs_D5NhJk) 
