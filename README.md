@@ -2,7 +2,7 @@
 
 Projeto de Modelagem Computacional. O pipeline detecta e segmenta plumas de chaminés em vídeo, mede a forma e o movimento de cada pluma ao longo do tempo e compara o lado para onde ela vai com o vento do ERA5.
 
-Tudo está em um notebook, com explicações em cada etapa: [`notebooks/fase_a_pipeline.ipynb`](notebooks/fase_a_pipeline.ipynb). O plano completo está em [`plano_projeto_plumas.md`](plano_projeto_plumas.md).
+Tudo está em um notebook, com explicações em cada etapa: [`notebooks/fase_a_pipeline.ipynb`](Proj Final/fase_a_pipeline.ipynb).
 
 ## Como rodar
 
